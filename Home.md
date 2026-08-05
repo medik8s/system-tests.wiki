@@ -1,4 +1,6 @@
-# CI Status
+# Dev CI Status
+
+* QE CI status can be found on the [medik8s CI Dashboard](https://ci-dashboard-medik8s-qe--runtime-int.apps.gpc.ocp-hub.prod.psi.redhat.com/)
 
 Overview of the presubmit end-to-end (`openshift-e2e`) jobs defined for each medik8s operator in [openshift/release](https://github.com/openshift/release/tree/main/ci-operator/config/medik8s). **Snapshot generated 2026-08-05 00:44 UTC** — re-run the generator script to refresh (see note below).
 
