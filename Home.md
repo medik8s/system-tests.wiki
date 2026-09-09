@@ -1,5 +1,7 @@
 # Dev CI Status
 
+* [RHWA OpenShift 5 operator upgrade status](https://github.com/medik8s/system-tests/wiki/RHWA-OpenShift-5-operator-upgrade-status)
+
 * QE CI status can be found on the [medik8s CI Dashboard](https://ci-dashboard-medik8s-qe--runtime-int.apps.gpc.ocp-hub.prod.psi.redhat.com/)
 
 Overview of the presubmit end-to-end (`openshift-e2e`) jobs defined for each medik8s operator in [openshift/release](https://github.com/openshift/release/tree/main/ci-operator/config/medik8s). **Snapshot generated 2026-08-05 00:44 UTC** — re-run the generator script to refresh (see note below).
@@ -209,4 +211,3 @@ Repo: [medik8s/customized-user-remediation](https://github.com/medik8s/customize
 |--------|--------------------|-------------|----------|---------|
 | main | OCP 4.16 | [![CUR main 4.16](https://img.shields.io/badge/build-no%20runs-lightgrey)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/pr-logs/directory/pull-ci-medik8s-customized-user-remediation-main-4.16-openshift-e2e) | — | [History](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/pr-logs/directory/pull-ci-medik8s-customized-user-remediation-main-4.16-openshift-e2e) |
 | main | OCP 4.17 | [![CUR main 4.17](https://img.shields.io/badge/build-no%20runs-lightgrey)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/pr-logs/directory/pull-ci-medik8s-customized-user-remediation-main-4.17-openshift-e2e) | — | [History](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/pr-logs/directory/pull-ci-medik8s-customized-user-remediation-main-4.17-openshift-e2e) |
-
